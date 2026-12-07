@@ -75,7 +75,7 @@
     "@nuxt/kit": "^4.6.4",
     "consola": "^3.4.2",
     "defu": "^6.1.7",
-    "mixpanel": "^0.24.0",
+    "mixpanel": "^0.26.0",
     "mixpanel-browser": "^2.86.0"
   },
   "devDependencies": {

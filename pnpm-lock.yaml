@@ -188,8 +188,8 @@ importers:
         specifier: ^6.1.7
         version: 6.1.7
       mixpanel:
-        specifier: ^0.24.0
-        version: 0.24.0(supports-color@10.2.2)
+        specifier: ^0.26.0
+        version: 0.26.0(supports-color@10.2.2)
       mixpanel-browser:
         specifier: ^2.86.0
         version: 2.86.0
@@ -6511,8 +6511,8 @@ packages:
   mixpanel-browser@2.86.0:
     resolution: {integrity: sha512-zv6xeLIr5celiLoQJNkZA+nl+Bq7k5+Ofumi7DxNAiJ3ZvFliFxcJm3asIGqnDt+8DsTj8NtLeGjB6JEpldT/A==}
 
-  mixpanel@0.24.0:
-    resolution: {integrity: sha512-R3auZjj9ldYfAH35A+7GMPJaUWcQ4eIjPDprv023fDH1M7OZuA6RZRGE2vj0MRyOWueH/PkjuHdVmDfvtVniLA==}
+  mixpanel@0.26.0:
+    resolution: {integrity: sha512-EvvqslO/d+x+8Eu9GAys/vFY9glR8U8YswiC9k/UI4k9mLUq/bGkLu2i0x3uMBPPfEZitFynZoSR/mJcuAv16A==}
     engines: {node: '>=10.0'}
 
   mkdirp-classic@0.5.3:
@@ -16122,7 +16122,7 @@ snapshots:
       '@types/json-logic-js': 2.0.5
       json-logic-js: 2.0.5
 
-  mixpanel@0.24.0(supports-color@10.2.2):
+  mixpanel@0.26.0(supports-color@10.2.2):
     dependencies:
       https-proxy-agent: 7.0.6(supports-color@10.2.2)
       json-logic-js: 2.0.5
