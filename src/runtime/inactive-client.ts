@@ -61,6 +61,7 @@ export function createInactiveClient(): MixpanelClient {
     reset: noop,
     clear_opt_in_out_tracking: noop,
     disable: noop,
+    object_to_tracking: noop,
     opt_in_tracking: noop,
     opt_out_tracking: noop,
     push: noop,
